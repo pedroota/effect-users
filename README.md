@@ -1,10 +1,10 @@
 # effect-users
 
-CRUD de users com [Effect](https://effect.website) v4 + Bun, banco em memória.
+Users CRUD API built with [Effect](https://effect.website) v4 + Bun, using an in-memory database.
 
 ```bash
 bun install
 bun run dev   # watch mode, http://localhost:3333
 ```
 
-Docs da API: http://localhost:3333/docs
+API docs: http://localhost:3333/docs
