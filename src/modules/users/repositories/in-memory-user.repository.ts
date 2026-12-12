@@ -1,10 +1,7 @@
 import { Effect, Layer, Ref } from "effect";
-import type { User } from "./users.schema";
-import {
-  type UserInput,
-  UserNotFound,
-  UserRepository,
-} from "./user.repository";
+import { UserNotFound } from "../domain/user.errors";
+import type { User } from "../domain/user.schema";
+import { type UserInput, UserRepository } from "./user.repository";
 
 export const InMemoryUserRepository = Layer.effect(
   UserRepository,

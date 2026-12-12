@@ -3,8 +3,8 @@ import { Layer } from "effect";
 import { HttpRouter } from "effect/http";
 import { HttpApiBuilder, HttpApiScalar } from "effect/http-api";
 import { api } from "./api";
-import { InMemoryUserRepository } from "./module/users/in-memory-user.repository";
-import { UsersHandler } from "./module/users/users.handler";
+import { InMemoryUserRepository } from "./modules/users/repositories/in-memory-user.repository";
+import { UsersHandler } from "./modules/users/http/users.handler";
 
 const ApiRoutes = HttpApiBuilder.layer(api, {
   openapiPath: "/openapi.json",

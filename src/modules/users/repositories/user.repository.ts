@@ -1,10 +1,6 @@
-import { Context, Effect, Schema } from "effect";
-import type { User } from "./users.schema";
-
-export class UserNotFound extends Schema.TaggedError<UserNotFound>()(
-  "UserNotFound",
-  { id: Schema.String },
-) {}
+import { Context, Effect } from "effect";
+import type { UserNotFound } from "../domain/user.errors";
+import type { User } from "../domain/user.schema";
 
 export type UserInput = Omit<User, "id">;
 

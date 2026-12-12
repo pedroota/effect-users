@@ -1,7 +1,7 @@
 import { Effect } from "effect";
 import { HttpApiBuilder, HttpApiError } from "effect/http-api";
-import { api } from "../../api";
-import { UserRepository } from "./user.repository";
+import { api } from "../../../api";
+import { UserRepository } from "../repositories/user.repository";
 
 export const UsersHandler = HttpApiBuilder.group(
   api,

@@ -1,7 +1,7 @@
 import { Schema } from "effect";
 import { HttpApiEndpoint, HttpApiGroup } from "effect/http-api";
 import { NotFound } from "effect/http-api/HttpApiError";
-import { CreateUser, IdParams, UpdateUser, User } from "./users.schema";
+import { CreateUser, IdParams, UpdateUser, User } from "../domain/user.schema";
 
 export class UsersGroup extends HttpApiGroup.make("users")
   .add(
